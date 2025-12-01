@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YUN21 | Ultimate Athletics</title>
+    <style>
+        /* 1. 전체 디자인 설정 */
+        body {
+            background-color: #000000; /* 배경: 블랙 */
+            color: #ffffff; /* 글자: 화이트 */
+            font-family: 'Helvetica', 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            height: 100vh;
+        }
+
+        /* 2. 로고 디자인 (Yun21) */
+        .logo {
+            font-size: 80px; /* 글자 크기 */
+            font-weight: 900; /* 아주 두껍게 */
+            letter-spacing: -3px; /* 자간을 좁혀서 단단하게 */
+            font-style: italic; /* 기울임 (속도감) */
+            line-height: 1;
+            margin-bottom: 20px;
+        }
+        
+        /* 21 부분만 파란색으로 강조 */
+        .highlight {
+            color: #0055FF; 
+        }
+
+        /* 3. 슬로건 디자인 */
+        .slogan {
+            font-size: 16px;
+            font-weight: 400;
+            color: #bbbbbb; /* 밝은 회색 */
+            text-transform: uppercase;
+            letter-spacing: 4px; /* 자간 넓게 */
+        }
+
+        /* 4. 하단 버튼 디자인 */
+        .footer {
+            margin-top: 60px;
+        }
+        .btn {
+            border: 2px solid #ffffff; /* 테두리 두께 */
+            padding: 15px 40px;
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+            font-size: 14px;
+            transition: 0.3s;
+            letter-spacing: 1px;
+        }
+        .btn:hover {
+            background-color: #0055FF; /* 마우스 올리면 파란색 배경 */
+            border-color: #0055FF; /* 테두리도 파란색 */
+            box-shadow: 0 0 15px #0055FF; /* 파란색 네온 효과 추가 */
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="logo">
+            YUN<span class="highlight">21</span>
+        </div>
+        
+        <div class="slogan">Gravity is Optional</div>
+
+        <div class="footer">
+            <a href="#" class="btn">COMING SOON</a>
+        </div>
+    </div>
+
+</body>
+</html>
